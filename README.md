@@ -15,9 +15,9 @@ O objetivo deste projeto é praticar conceitos importantes de desenvolvimento em
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Python **
-- **Tkinter** (Interface gráfica)
-- **SQLite** (Banco de dados local)
+- **Python** — Lógica da aplicação e integração do sistema
+- **Tkinter** — Interface gráfica
+- **SQLite** — Banco de dados local
 
 ## ⚙️ Funcionalidades
 
